@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnOlam · Halimjon Hasanov | Dasturchi & Kiberxavfsizlik</title>
+    <meta name="description"
+        content="Halimjon Hasanov — dasturchi va kiberxavfsizlik izlovchisi. OnOlam platformasining muallifi.">
+    <meta name="author" content="Halimjon Hasanov">
+    <meta property="og:title" content="OnOlam · Halimjon Hasanov">
+    <meta property="og:description" content="Dasturchi va kiberxavfsizlik izlovchisi. OnOlam platformasining muallifi.">
+    <meta property="og:image" content="OnOlam.jpg">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◈</text></svg>">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== SIDE NAV ===== -->
+    <nav class="side-nav" id="sideNav">
+        <div class="nav-logo">
+            <span class="logo-icon">◈</span>
+            <span class="logo-text">On<span>Olam</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero" class="nav-item" data-section="hero"> <i class="fas fa-home"></i> <span
+                        class="nav-label">Bosh</span></a></li>
+            <li><a href="#about" class="nav-item" data-section="about"> <i class="fas fa-user"></i> <span
+                        class="nav-label">Haqimda</span></a></li>
+            <li><a href="#projects" class="nav-item" data-section="projects"><i class="fas fa-briefcase"></i><span
+                        class="nav-label">Loyihalar</span></a></li>
+            <li><a href="#skills" class="nav-item" data-section="skills"> <i class="fas fa-code"></i> <span
+                        class="nav-label">Ko'nikmalar</span></a></li>
+            <li><a href="#journey" class="nav-item" data-section="journey"> <i class="fas fa-road"></i> <span
+                        class="nav-label">Yo'lim</span></a></li>
+            <li><a href="#contact" class="nav-item" data-section="contact"> <i class="fas fa-envelope"></i><span
+                        class="nav-label">Aloqa</span></a></li>
+        </ul>
+        <div class="nav-socials">
+            <a href="https://github.com/OnOlam" target="_blank" class="social-icon" title="GitHub"> <i
+                    class="fab fa-github"></i></a>
+            <a href="https://t.me/onolam_platform" target="_blank" class="social-icon" title="Telegram"><i
+                    class="fab fa-telegram"></i></a>
+            <a href="https://instagram.com/onolam.uz" target="_blank" class="social-icon" title="Instagram"><i
+                    class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/@onolam" target="_blank" class="social-icon" title="YouTube"> <i
+                    class="fab fa-youtube"></i></a>
+        </div>
+    </nav>
+
+    <!-- ===== MOBILE TOP BAR ===== -->
+    <div class="mobile-bar" id="mobileBar">
+        <div class="mobile-logo">
+            <span class="logo-icon">◈</span>
+            <span class="logo-text">On<span>Olam</span></span>
+        </div>
+        <button class="burger" id="burgerBtn" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+
+    <!-- ===== MOBILE DRAWER ===== -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-inner">
+            <div class="drawer-logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">On<span>Olam</span></span>
+            </div>
+            <ul class="drawer-links">
+                <li><a href="#hero" class="drawer-item" data-section="hero"> <i class="fas fa-home"></i> Bosh sahifa</a>
+                </li>
+                <li><a href="#about" class="drawer-item" data-section="about"> <i class="fas fa-user"></i> Haqimda</a>
+                </li>
+                <li><a href="#projects" class="drawer-item" data-section="projects"><i class="fas fa-briefcase"></i>
+                        Loyihalar</a></li>
+                <li><a href="#skills" class="drawer-item" data-section="skills"> <i class="fas fa-code"></i>
+                        Ko'nikmalar</a></li>
+                <li><a href="#journey" class="drawer-item" data-section="journey"> <i class="fas fa-road"></i>
+                        Yo'lim</a></li>
+                <li><a href="#contact" class="drawer-item" data-section="contact"> <i class="fas fa-envelope"></i>
+                        Aloqa</a></li>
+            </ul>
+            <div class="drawer-socials">
+                <a href="https://github.com/OnOlam" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://t.me/onolam_platform" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="https://instagram.com/onolam.uz" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@onolam" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+            <a href="https://onolam.netlify.app" target="_blank" class="drawer-cta">
+                <i class="fas fa-external-link-alt"></i> OnOlam Platform
+            </a>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <main class="main-content">
+
+        <!-- ===== 00 · HERO ===== -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-grid-lines"></div>
+            <div class="hero-wrapper">
+                <div class="hero-text">
+                    <div class="hero-terminal-bar">
+                        <span class="terminal-dot td-red"></span>
+                        <span class="terminal-dot td-yellow"></span>
+                        <span class="terminal-dot td-green"></span>
+                        <span class="terminal-prompt">OnOlam@halimjon:~$</span>
+                        <span class="terminal-cmd">whoami</span>
+                        <span class="terminal-cursor">_</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Halimjon</span>
+                        <span class="title-line accent">Hasanov</span>
+                        <span class="title-badge">@OnOlam</span>
+                        <span class="title-badge">› Dasturchi · Kiberxavfsizlik izlovchisi</span>
+                    </h1>
+                    <div class="hero-tagline">
+                        <i class="fas fa-terminal tagline-icon"></i>
+                        OnOlam platformasining muallifi. Kod yozaman — tizimlarni himoya qilishni o'rganaman.
+                    </div>
+                    <p class="hero-description">
+                        Davlatimizda kiberxavfsizlik ta'limini ommalashtirish yo'lida izlanaman.
+                    </p>
+                    <div class="hero-chips">
+                        <span class="hero-chip"><i class="fab fa-python"></i> Python</span>
+                        <span class="hero-chip"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="hero-chip"><i class="fab fa-linux"></i> Kali Linux</span>
+                        <span class="hero-chip"><i class="fas fa-shield-halved"></i> Pentesting</span>
+                        <span class="hero-chip"><i class="fas fa-mobile-alt"></i> Termux</span>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat"><span class="stat-number" data-target="2">0</span><span
+                                class="stat-plus">+</span><span class="stat-label">yil tajriba</span></div>
+                        <div class="hero-stat"><span class="stat-number" data-target="7">0</span><span
+                                class="stat-plus">+</span><span class="stat-label">loyiha</span></div>
+                        <div class="hero-stat"><span class="stat-number" data-target="10">0</span><span
+                                class="stat-plus">+</span><span class="stat-label">Linux distro</span></div>
+                        <div class="hero-stat"><span class="stat-number" data-target="2">0</span><span
+                                class="stat-year">yil</span><span class="stat-label">Termux tajriba</span></div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> Loyihalar</a>
+                        <a href="https://onolam.netlify.app" target="_blank" class="btn-secondary"><i
+                                class="fas fa-external-link-alt"></i> OnOlam Platform</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="geo-shape s1"></div>
+                    <div class="geo-shape s2"></div>
+                    <div class="geo-shape s3"></div>
+                    <div class="hero-avatar">
+                        <img src="OnOlam.jpg" alt="Halimjon Hasanov"
+                            onerror="this.src='https://placehold.co/300x300/1a1f2e/00ff88?text=OnOlam'">
+                        <div class="avatar-status"><span class="status-dot"></span> Active</div>
+                    </div>
+                    <div class="hero-code-badge"><code>halimjon@onolam:~$</code></div>
+                </div>
+            </div>
+            <div class="scroll-indicator"><span>Batafsil</span><i class="fas fa-arrow-down"></i></div>
+        </section>
+
+        <!-- ===== 01 · ABOUT ===== -->
+        <section id="about" class="about-section">
+            <div class="section-header reveal">
+                <div class="sec-num">// 01</div>
+                <h2 class="sec-title">Men <span>haqimda</span></h2>
+                <div class="sec-line"></div>
+            </div>
+            <div class="about-grid reveal">
+                <div class="about-image">
+                    <div class="img-border"></div>
+                    <div class="img-main">
+                        <img src="halimjon.png" alt="Halimjon Hasanov"
+                            onerror="this.src='https://placehold.co/500x620/1a1f2e/00ff88?text=OnOlam+Creator'">
+                    </div>
+                    <div class="img-badge"><span class="badge-icon">◈</span><span class="badge-text">OnOlam ·
+                            2026</span></div>
+                </div>
+                <div class="about-content">
+                    <p class="about-quote">"OnOlam — bu mening <span class="hl">asosiy loyiham</span> va kelajak rejam."
+                    </p>
+                    <p class="about-text">Men Halimjon Hasanov — dasturchi va kiberxavfsizlik izlovchisi. OnOlam
+                        platformasining muallifi. Har yozgan kodim, har o'rganilgan mavzu — barchasini platforma orqali
+                        boshqalar bilan ulashaman.</p>
+                    <p class="about-text">Kiberxavfsizlik mutaxassisi bo'lish yo'lida izlanmoqdaman. Har bir qadamni
+                        hujjatlashtirib, OnOlam platformasiga qo'shib boraman — o'z sayohatim boshqalarga ilhom va bilim
+                        manbai bo'lsin.</p>
+                    <div class="about-facts">
+                        <div class="fact-item"><span class="fact-icon"><i class="fas fa-user-astronaut"></i></span>
+                            <div><span class="fact-label">Ism / Laqab</span><span class="fact-value">Halimjon Hasanov ·
+                                    @OnOlam</span></div>
+                        </div>
+                        <div class="fact-item"><span class="fact-icon"><i class="fas fa-crosshairs"></i></span>
+                            <div><span class="fact-label">Yo'nalish</span><span class="fact-value">Dasturlash ·
+                                    Kiberxavfsizlik</span></div>
+                        </div>
+                        <div class="fact-item"><span class="fact-icon"><i class="fas fa-chart-line"></i></span>
+                            <div><span class="fact-label">Tajriba</span><span class="fact-value">2+ yil amaliy
+                                    ish</span></div>
+                        </div>
+                        <div class="fact-item"><span class="fact-icon"><i class="fas fa-heart"></i></span>
+                            <div><span class="fact-label">Hobbi</span><span class="fact-value">Linux
+                                    Distributions</span></div>
+                        </div>
+                        <div class="fact-item"><span class="fact-icon"><i class="fab fa-github"></i></span>
+                            <div><span class="fact-label">GitHub</span><span class="fact-value"><a
+                                        href="https://github.com/OnOlam" target="_blank">@OnOlam <i
+                                            class="fas fa-external-link-alt"></i></a></span></div>
+                        </div>
+                    </div>
+                    <div class="about-goal"><i class="fas fa-bullseye"></i><span>Maqsad: Davlatimizda kiberxavfsizlik
+                            ta'limini ommalashtirish</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ONOLAM PLATFORM CTA ===== -->
+        <section class="cta-section">
+            <div class="cta-inner">
+                <div class="cta-term-header">
+                    <span class="terminal-dot td-red"></span><span class="terminal-dot td-yellow"></span><span
+                        class="terminal-dot td-green"></span>
+                    <span class="cta-term-title">onolam@platform:~$</span>
+                </div>
+                <div class="cta-body">
+                    <div class="cta-text">
+                        <div class="cta-label">// Mening asosiy loyiham</div>
+                        <h2 class="cta-title">OnOlam <span>Platform</span></h2>
+                        <p class="cta-desc">O'zbek tilida kiberxavfsizlik mutaxassislarini tayyorlaydigan to'liq ta'lim
+                            platformasi. Brauzer terminali, AI yordamchi, video darslar va sertifikatlar — barchasini
+                            bir joyda. Bepul. Terminal bilan. Sertifikat bilan.</p>
+                        <div class="cta-features">
+                            <div class="cta-feat"><i class="fas fa-check-circle"></i> Bepul boshlash</div>
+                            <div class="cta-feat"><i class="fas fa-check-circle"></i> O'zbek tilida</div>
+                            <div class="cta-feat"><i class="fas fa-check-circle"></i> Amaliy darslar</div>
+                            <div class="cta-feat"><i class="fas fa-check-circle"></i> Sertifikat</div>
+                        </div>
+                        <a href="https://onolam.netlify.app" target="_blank" class="btn-primary"><i
+                                class="fas fa-external-link-alt"></i> Platformaga kirish</a>
+                    </div>
+                    <div class="cta-screen">
+                        <p><span class="t-g">$</span> onolam --start</p>
+                        <p><span class="t-ok">✓</span> Platforma ishga tushdi</p>
+                        <p class="t-bl"></p>
+                        <p><span class="t-g">$</span> kurs --list</p>
+                        <div class="t-pl"><span class="t-ar">→</span> HTML5 /CSS3 <span class="t-bar"><span
+                                    style="width:80%"></span></span> 80%</div>
+                        <div class="t-pl"><span class="t-ar">→</span> JavaScript / Node.js <span class="t-bar"><span
+                                    style="width:60%"></span></span> 60%</div>
+                        <div class="t-pl"><span class="t-ar">→</span> Python / Django <span class="t-bar"><span
+                                    style="width:50%"></span></span> 50%</div>
+                        <div class="t-pl"><span class="t-ar">→</span> Linux / Windows<span class="t-bar"><span
+                                    style="width:60%"></span></span> 60%</div>
+                        <div class="t-pl"><span class="t-ar">→</span> Termux <span class="t-bar"><span
+                                    style="width:80%"></span></span> 80%</div>
+                        <p class="t-bl"></p>
+                        <p><span class="t-g">$</span> sertifikat --olish</p>
+                        <p><span class="t-w">⚠</span> <span class="t-wt">Pro tarifga o'ting</span></p>
+                        <div class="t-rating"><i class="fas fa-star"></i> 4.6 <span>Reyting</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS ===== -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <div class="sec-num">// 02</div>
+                <h2 class="sec-title">Mening <span>loyihalarim</span></h2>
+                <div class="sec-line"></div>
+            </div>
+
+            <!-- Filter tugmalari -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Hammasi</button>
+                <button class="filter-btn" data-filter="talim">Ta'lim</button>
+                <button class="filter-btn" data-filter="cyber">Kiberxavfsizlik</button>
+                <button class="filter-btn" data-filter="amaliy">Amaliy</button>
+            </div>
+
+            <!-- Featured card (full width) -->
+            <div class="projects-featured">
+                <div class="project-card featured" data-category="talim cyber">
+                    <div class="project-image">
+                        <img src="onolam.png" alt="OnOlam Platform"
+                            onerror="this.src='https://placehold.co/800x450/1a1f2e/00ff88?text=OnOlam+Platform'">
+                        <div class="project-overlay">
+                            <a href="https://onolam.netlify.app" target="_blank" class="project-view-btn">Live Demo <i
+                                    class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-badge">⭐ ASOSIY LOYIHA</div>
+                        <div class="project-category">
+                            <i class="fab fa-linux"></i> Kiberxavfsizlik · Ta'lim Platformasi
+                        </div>
+                        <h3 class="project-title">OnOlam Platform</h3>
+                        <p class="project-date">2024 — v5.6.0 — hozirgacha</p>
+                        <p class="project-description">
+                            O'zbek tilida kiberxavfsizlik mutaxassislarini tayyorlaydigan to'liq ta'lim platformasi.
+                            Brauzer terminali, AI yordamchi, video darslar va sertifikatlar.
+                        </p>
+                        <div class="project-techs">
+                            <span class="tech-icon"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="tech-icon"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="tech-icon"><i class="fab fa-js"></i> JavaScript</span>
+                            <span class="tech-icon"><i class="fab fa-python"></i> Python / Django</span>
+                            <span class="tech-icon"><i class="fas fa-database"></i> SQL / PostgreSQL</span>
+                            <span class="tech-icon"><i class="fas fa-book"></i> Kiberxavfsizlik resurslari</span>
+                            <span class="tech-icon"><i class="fas fa-code-branch"></i> v5.6.0</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://onolam.netlify.app" target="_blank" class="btn-primary btn-sm">
+                                <i class="fas fa-external-link-alt"></i> Platformaga o'tish
+                            </a>
+                            <a href="https://github.com/OnOlam/OnOlam-Platforma" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> GitHub'da ko'rish
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid (2 ustun) -->
+            <div class="projects-grid">
+                <div class="project-card" data-category="talim cyber">
+                    <div class="project-image">
+                        <img src="kutubhona.png" alt="Kitobxona"
+                            onerror="this.src='https://placehold.co/600x400/1a1f2e/00d4ff?text=Kitobxona'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-view-btn modal-trigger" data-project="kitobxona">Ko'rish <i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category"><i class="fas fa-book"></i> Kitobxona · Kiberxavfsizlik resurslari
+                        </div>
+                        <h3 class="project-title">Kitobxona</h3>
+                        <p class="project-date">2024 — v1.0.0</p>
+                        <!-- <p class="project-description">
+                            Kiberxavfsizlik resurslarini taqdim etuvchi platforma. Foydalanuvchilar kitoblar,
+                            maqolalar va o'quv materiallarini topishi mumkin. OnOlam platformasi bilan
+                            integratsiya jarayoni davom etmoqda.
+                        </p> -->
+                        <div class="project-techs">
+                            <span class="tech-icon"><i class="fab fa-html5"></i> HTML</span>
+                            <span class="tech-icon"><i class="fab fa-css3-alt"></i> CSS</span>
+                            <span class="tech-icon"><i class="fab fa-js"></i> JS</span>
+                            <span class="tech-icon"><i class="fab fa-python"></i> Flask</span>
+                            <span class="tech-icon"><i class="fas fa-database"></i> PostgreSQL</span>
+                            <span class="tech-icon"><i class="fas fa-code-branch"></i> v1.0.0</span>
+                        </div>
+                        <a href="https://github.com/OnOlam/Donishgoh/tree/main/Kutubxona" target="_blank"
+                            class="project-link">
+                            <i class="fab fa-github"></i> GitHub'da ko'rish
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="amaliy">
+                    <div class="project-image">
+                        <img src="donishgoh.png" alt="Donishgoh"
+                            onerror="this.src='https://placehold.co/600x400/1a1f2e/7c3aed?text=Donishgoh'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-view-btn modal-trigger" data-project="donishgoh">Ko'rish <i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-badge sm">⭐ ILK LOYIHA</div>
+                        <div class="project-category"><i class="fas fa-university"></i> Donishgoh · Veb Platforma</div>
+                        <h3 class="project-title">Donishgoh</h3>
+                        <p class="project-date">2024 — v4.5.0</p>
+                        <!-- <p class="project-description">
+                            Talabalar va o'qituvchilar uchun sodda va qulay akademik boshqaruv platformasi.
+                            Mening birinchi yaratgan veb platformam — o'quv jarayonini soddalashtirishga qaratilgan.
+                        </p> -->
+                        <div class="project-techs">
+                            <span class="tech-icon"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="tech-icon"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="tech-icon"><i class="fab fa-js"></i> JS</span>
+                            <span class="tech-icon"><i class="fab fa-python"></i> Flask</span>
+                            <span class="tech-icon"><i class="fas fa-database"></i> SQLite</span>
+                            <span class="tech-icon"><i class="fas fa-code-branch"></i> v4.5.0</span>
+                        </div>
+                        <a href="https://github.com/OnOlam/Birinchi_loiha/tree/main/Praekt/donishgoh_tizimi"
+                            target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> GitHub'da ko'rish
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="amaliy">
+                    <div class="project-image">
+                        <img src="davomot.png" alt="Davomot"
+                            onerror="this.src='https://placehold.co/600x400/1a1f2e/00ff88?text=Davomot'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-view-btn modal-trigger" data-project="davomot">Ko'rish <i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-badge sm">⭐ BIRINCHI SOTILGAN</div>
+                        <div class="project-category"><i class="fas fa-university"></i> Davomot · Veb Platforma</div>
+                        <h3 class="project-title">Davomot</h3>
+                        <p class="project-date">2025 — v2.0.0</p>
+                        <!-- <p class="project-description">
+                            Talabalar uchun davomot platformasi. Real vaqt rejimida ishlaydi — aynan shu xususiyati
+                            tufayli mening birinchi sotilgan loyiham bo'lib qoldi.
+                        </p> -->
+                        <div class="project-techs">
+                            <span class="tech-icon"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="tech-icon"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="tech-icon"><i class="fab fa-js"></i> JS</span>
+                            <span class="tech-icon"><i class="fab fa-python"></i> Flask</span>
+                            <span class="tech-icon"><i class="fas fa-database"></i> SQLite</span>
+                            <span class="tech-icon"><i class="fas fa-code-branch"></i> v2.0.0</span>
+                        </div>
+                        <a href="https://github.com/OnOlam/Ikkinchi-Zakas/tree/main/Alijon_2" target="_blank"
+                            class="project-link">
+                            <i class="fab fa-github"></i> GitHub'da ko'rish
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="talim">
+                    <div class="project-image">
+                        <img src="python.png" alt="Python O'rganish"
+                            onerror="this.src='https://placehold.co/600x400/1a1f2e/7c3aed?text=Python+Platform'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-view-btn modal-trigger" data-project="python">Ko'rish <i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category"><i class="fas fa-graduation-cap"></i> Python · Ta'lim Platformasi
+                        </div>
+                        <h3 class="project-title">Python O'rganish Platformasi</h3>
+                        <p class="project-date">2025 — v0.1.0</p>
+                        <!-- <p class="project-description">
+                            Python dasturlash tilini o'rgatuvchi veb platforma. Faqatgina Python ni chuqur
+                            o'rganishga qaratilgan — amaliy hamda nazariy mashqlar bilan.
+                        </p> -->
+                        <div class="project-techs">
+                            <span class="tech-icon"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="tech-icon"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="tech-icon"><i class="fab fa-js"></i> JS</span>
+                            <span class="tech-icon"><i class="fab fa-python"></i> Flask</span>
+                            <span class="tech-icon"><i class="fas fa-database"></i> SQLite</span>
+                            <span class="tech-icon"><i class="fas fa-code-branch"></i> v0.1.0</span>
+                        </div>
+                        <a href="https://github.com/OnOlam/Talim/tree/main/Dars" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> GitHub'da ko'rish
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="talim cyber">
+                    <div class="project-image">
+                        <img src="telefon.png" alt="Telefon Kurs"
+                            onerror="this.src='https://placehold.co/600x400/1a1f2e/7c3aed?text=Telefon+Kurs'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-view-btn modal-trigger" data-project="telefon">Ko'rish <i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category"><i class="fas fa-mobile-alt"></i> Phone · Ta'lim Platformasi</div>
+                        <h3 class="project-title">Kompyutersiz Dasturlashni O'rganing</h3>
+                        <p class="project-date">2025 — v0.1.0</p>
+                        <!-- <p class="project-description">
+                            Oddiy telefon yordamida dasturlash hamda kiberxavfsizlikni o'rganish platformasi.
+                            Kompyuterga ega bo'lmagan foydalanuvchilar uchun maxsus mo'ljallangan.
+                        </p> -->
+                        <div class="project-techs">
+                            <span class="tech-icon"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="tech-icon"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="tech-icon"><i class="fab fa-js"></i> JS</span>
+                            <span class="tech-icon"><i class="fas fa-code-branch"></i> v0.1.0</span>
+                        </div>
+                        <a href="https://github.com/OnOlam/Talim/tree/main/Kurs" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> GitHub'da ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== 03 · SKILLS ===== -->
+        <section id="skills" class="skills-section">
+            <div class="section-header reveal">
+                <div class="sec-num">// 03</div>
+                <h2 class="sec-title">Texnik <span>ko'nikmalar</span></h2>
+                <div class="sec-line"></div>
+            </div>
+            <p class="skills-intro reveal">Har bir texnologiyani avval nazariy o'rgandim, so'ng amaliyotda qo'llab
+                ko'rdim. Hech kim mukammal emas — shu jumladan men ham. Lekin bilimga chegara qo'ymaslik — mening asosiy
+                taktikam.</p>
+            <div class="skills-grid">
+                <div class="skill-card reveal" data-level="70">
+                    <div class="sk-icons"><i class="fab fa-html5"></i><i class="fab fa-css3-alt"></i><i
+                            class="fab fa-js"></i></div>
+                    <div class="sk-header">
+                        <h3>Frontend</h3><span class="sk-lv">O'rta</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <div class="sk-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript
+                            (ES6+)</span><span>Responsive Design</span><span>DOM Manipulation</span></div>
+                </div>
+                <div class="skill-card reveal" data-level="40">
+                    <div class="sk-icons"><i class="fab fa-python"></i><i class="fab fa-node-js"></i><i
+                            class="fas fa-database"></i></div>
+                    <div class="sk-header">
+                        <h3>Backend & DB</h3><span class="sk-lv">Boshlang'ich</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <div class="sk-tags">
+                        <span>Python</span><span>Flask</span><span>Django</span><span>Node.js</span><span>SQL</span><span>SQLite</span><span>PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-level="86">
+                    <div class="sk-icons"><i class="fab fa-linux"></i><i class="fas fa-terminal"></i><i
+                            class="fas fa-mobile-alt"></i></div>
+                    <div class="sk-header">
+                        <h3>Linux & Terminal</h3><span class="sk-lv">Kuchli</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <div class="sk-tags"><span>Kali Linux</span><span>Ubuntu</span><span>Debian</span><span>Linux
+                            Mint</span><span>MX
+                            Linux</span><span>Garuda</span><span>Lubuntu</span><span>BunsenLabs</span><span>Tails</span><span>Termux</span><span>Bash/Shell</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-level="26">
+                    <div class="sk-icons"><i class="fas fa-shield-halved"></i><i class="fas fa-search"></i><i
+                            class="fas fa-user-secret"></i></div>
+                    <div class="sk-header">
+                        <h3>Kiberxavfsizlik</h3><span class="sk-lv">O'rganmoqdaman</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <div class="sk-tags"><span>Ethical Hacking</span><span>Brute
+                            Force</span><span>Nmap</span><span>OSINT</span><span>XSS</span><span>SQL
+                            Injection</span><span>Pentesting</span></div>
+                </div>
+                <div class="skill-card reveal" data-level="80">
+                    <div class="sk-icons"><i class="fab fa-git-alt"></i><i class="fab fa-github"></i><i
+                            class="fas fa-code"></i></div>
+                    <div class="sk-header">
+                        <h3>DevTools</h3><span class="sk-lv">Kuchli</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <div class="sk-tags"><span>Git</span><span>GitHub</span><span>VS
+                            Code</span><span>PyCharm</span><span>Terminal/CLI</span><span>Chrome DevTools</span></div>
+                </div>
+                <div class="skill-card reveal learning">
+                    <div class="sk-icons">
+                        <i class="fas fa-flag"></i>
+                        <i class="fas fa-key"></i>
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <div class="sk-header">
+                        <h3>Hozir o'rganmoqdaman</h3>
+                    </div>
+                    <div class="sk-tags learning-tags"><span>CTF
+                            Challenges</span><span>Metasploit</span><span>Wireshark</span><span>Burp
+                            Suite</span><span>AI / LLM</span><span>LLM
+                            arxitekturasi</span><span>Docker</span><span>Ubuntu Server</span></div>
+                </div>
+            </div>
+            <div class="skills-stats reveal">
+                <div class="ss-item"><i class="fab fa-linux"></i><span><strong>10+</strong> Linux distributivi</span>
+                </div>
+                <div class="ss-item"><i class="fas fa-mobile-alt"></i><span><strong>2 yil</strong> Termux tajriba</span>
+                </div>
+                <div class="ss-item"><i class="fab fa-github"></i><span><strong>6+</strong> GitHub loyiha</span></div>
+            </div>
+        </section>
+
+        <!-- ===== 04 · JOURNEY ===== -->
+        <section id="journey" class="journey-section">
+            <div class="section-header reveal">
+                <div class="sec-num">// 04</div>
+                <h2 class="sec-title">Mening <span>yo'lim</span></h2>
+                <div class="sec-line"></div>
+            </div>
+            <div class="journey-wrap">
+                <div class="journey-left reveal">
+                    <p class="journey-quote">2023-yildan to bugunga qadar — har bir yil yangi bilim, yangi tajriba,
+                        yangi qadam. Oddiy telefonda Termux bilan boshlangan bu yo'l, hozirda Linux distributivlarini
+                        o'rganish, veb sahifalar yaratish va kiberxavfsizlik sohasida izlanishlarga olib keldi. Har bir
+                        xato — sabоq, har bir loyiha — o'sish. Bilim ulashilganda ko'payadi.</p>
+                    <div class="jstats">
+                        <div class="jstat"><span class="jnum">2+</span><span class="jlbl">Yillik tajriba</span></div>
+                        <div class="jstat"><span class="jnum">10+</span><span class="jlbl">Linux Distro</span></div>
+                        <div class="jstat"><span class="jnum">6+</span><span class="jlbl">Loyiha</span></div>
+                    </div>
+                </div>
+                <div class="journey-timeline">
+                    <div class="tl-item">
+                        <div class="tl-dot-wrap">
+                            <div class="tl-dot"></div>
+                        </div>
+                        <div class="tl-year">2023</div>
+                        <div class="tl-card">
+                            <h3>Termux — Boshlanish</h3>
+                            <p>Termux — Linuxning Android versiyasi bilan tanishdim. Bu mening Linux bilan ilk
+                                uchrashuvim edi. O'sha kundan beri Termux doimo men bilan.</p>
+                            <div class="tl-tags"><span>Termux</span><span>Android</span><span>Bash</span></div>
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot-wrap">
+                            <div class="tl-dot"></div>
+                        </div>
+                        <div class="tl-year">2024</div>
+                        <div class="tl-card">
+                            <h3>HTML5 / CSS3</h3>
+                            <p>Dasturlashga qiziqishim ortdi. YouTube darslaridan HTML va CSS ni o'rgandim. Termux
+                                orqali birinchi sodda veb sahifamni yarata oldim.</p>
+                            <div class="tl-tags"><span>HTML5</span><span>CSS3</span><span>Termux</span></div>
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot-wrap">
+                            <div class="tl-dot"></div>
+                        </div>
+                        <div class="tl-year">2024</div>
+                        <div class="tl-card">
+                            <h3>AI bilan tanishuv</h3>
+                            <p>Claude AI, ChatGPT, Gemini, DeepSeek — sun'iy intellekt asboblarini o'rganishni
+                                boshladim.</p>
+                            <div class="tl-tags"><span>AI</span><span>LLM</span><span>Claude
+                                    AI</span><span>ChatGPT</span></div>
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot-wrap">
+                            <div class="tl-dot"></div>
+                        </div>
+                        <div class="tl-year">2025</div>
+                        <div class="tl-card">
+                            <h3>Kiberxavfsizlik yo'li</h3>
+                            <p>Linuxni o'rganayotgan har kim bir kun kiberxavfsizlikka qiziqadi — men ham chetda
+                                qolmadim. Ilk ustozim [Saud A.] — hozirda ham shu yo'lni davom ettirmoqdaman.</p>
+                            <div class="tl-tags"><span>Ethical Hacking</span><span>OSINT</span><span>Kali Linux</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot-wrap">
+                            <div class="tl-dot"></div>
+                        </div>
+                        <div class="tl-year">2025</div>
+                        <div class="tl-card">
+                            <h3>Python, Flask / Django</h3>
+                            <p>Kiberxavfsizlikda birinchi o'rinda turadigan dasturlash tiliga qiziqishim ortdi. Hozirda
+                                loyihalarimning 80 foizi Python bilan yozilgan.</p>
+                            <div class="tl-tags"><span>Python</span><span>Flask</span><span>Django</span></div>
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot-wrap">
+                            <div class="tl-dot"></div>
+                        </div>
+                        <div class="tl-year">2026</div>
+                        <div class="tl-card">
+                            <h3>JavaScript / Node.js</h3>
+                            <p>Ko'plab hacking amaliyotlar brauzer orqali amalga oshiriladi — buning uchun JS zarur. Shu
+                                sababli o'rganishni boshladim.</p>
+                            <div class="tl-tags"><span>JavaScript</span><span>Node.js</span></div>
+                        </div>
+                    </div>
+                    <div class="tl-item tl-active">
+                        <div class="tl-dot-wrap">
+                            <div class="tl-dot tl-glow"></div>
+                        </div>
+                        <div class="tl-year">2026</div>
+                        <div class="tl-card">
+                            <h3>OnOlam — mening hayotim</h3>
+                            <p>Ideya 2024-yilda tug'ildi — yildan yilga rivojlandi. 2026-yil 6-iyun kuni internetga
+                                start berildi. Barcha bilim va tajribalarim OnOlam platformasida jamlangan.</p>
+                            <div class="tl-tags"><span>Platform</span><span>Cybersecurity</span><span>IT</span><span
+                                    class="tl-live">LIVE ✓</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== STATS ===== -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fas fa-code"></i></div>
+                    <div class="stat-number" data-target="7">0</div>
+                    <div class="stat-label">loyiha</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fab fa-linux"></i></div>
+                    <div class="stat-number" data-target="10">0</div>
+                    <div class="stat-label">Linux distributivi</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="stat-number" data-target="2">0</div>
+                    <div class="stat-label">yil Termux tajriba</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fab fa-github"></i></div>
+                    <div class="stat-number" data-target="6">0</div>
+                    <div class="stat-label">GitHub loyiha</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TESTIMONIALS ===== -->
+        <section id="testimonials" class="testi-section">
+            <div class="section-header reveal">
+                <div class="sec-num">// 05</div>
+                <h2 class="sec-title">Foydalanuvchilar <span>fikrlari</span></h2>
+                <div class="sec-line"></div>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card reveal">
+                    <div class="testi-stars">★★★★★</div>
+                    <p class="testi-text">Halimjon o'rganishdan to'xtamaydigan, doimo yangi narsalarga intiladigan
+                        inson. OnOlam platformasida o'rganganlarini boshqalar bilan bo'lishmoqda — bu esa uning
+                        bilimlarini yanada mustahkamlaydi va boshqalarga ham ilhom beradi.</p>
+                    <div class="testi-author">
+                        <div class="testi-icon">🧑‍🦰</div>
+                        <div>
+                            <h4>Zaripov S.</h4><span>O'qituvchi 👨‍🏫</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="testi-stars">★★★★★</div>
+                    <p class="testi-text">Do'stlarim ichida qiziqgan sohasini qo'rqmay o'rgana oladigan yagona inson bu
+                        Halimjon. U biladigan va o'rganayotgan bilimlarini eshitib hayratlanaman. Doimo biror narsani
+                        o'rganadi va o'rgatadi.</p>
+                    <div class="testi-author">
+                        <div class="testi-icon">🧑‍💻</div>
+                        <div>
+                            <h4>Fozilov F.</h4><span>Vibe Coder 🤖</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="testi-stars">★★★★★</div>
+                    <p class="testi-text">Halimjon o'rganganlarini boshqalar bilan bo'lishadi — bu uning o'rganish
+                        jarayonini samarali qiladi. Meni hayratlantiradigon tomoni: boshqalar qo'rqqan kiberxavfsizlik
+                        sohasini qo'rqmay o'rganayotgani.</p>
+                    <div class="testi-author">
+                        <div class="testi-icon">👩‍🎓</div>
+                        <div>
+                            <h4>Ergasheva M.</h4><span>Frontend Developer 🎨</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 06 · CONTACT — 2 TERMINAL ===== -->
+        <section id="contact" class="contact-section">
+            <div class="section-header reveal">
+                <div class="sec-num">// 06</div>
+                <h2 class="sec-title">Aloqa va <span>Ijtimoiy tarmoqlar</span></h2>
+                <div class="sec-line"></div>
+            </div>
+            <div class="contact-grid">
+
+                <div class="term-box reveal">
+                    <div class="term-head contact-head">
+                        <div class="term-dots"><span class="dot r"></span><span class="dot y"></span><span
+                                class="dot g"></span></div>
+                        <div class="term-title">root@onolam:~/aloqa$</div>
+                    </div>
+                    <div class="term-body">
+                        <p class="term-txt">> Xavfsiz ulanishni ishga tushirish... <span class="t-ok">[OK]</span><br>> To'g'ridan-to'g'ri aloqa o'rnatish uchun kanalni tanlang:<br>> Foydalanuvchi kiritishi kutilmoqda... <span class="cur-g">_</span></p>
+                        <div class="ch-grid">
+                            <a href="mailto:onolam_platform.clicker440@silomails.com" class="ch-card">
+                                <div class="ch-icon gmail-i"><i class="fab fa-google"></i></div>
+                                <div class="ch-info">
+                                    <div class="ch-name">GMAIL</div>
+                                    <div class="ch-desc">Rasmiy xatlar uchun</div>
+                                </div>
+                                <div class="ch-act">> connect_</div>
+                            </a>
+                            <a href="https://t.me/onolam_bot" target="_blank" class="ch-card">
+                                <div class="ch-icon tg-i"><i class="fab fa-telegram-plane"></i></div>
+                                <div class="ch-info">
+                                    <div class="ch-name">TELEGRAM</div>
+                                    <div class="ch-desc">Tezkor muloqot</div>
+                                </div>
+                                <div class="ch-act">> connect_</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="term-box reveal">
+                    <div class="term-head follow-head">
+                        <div class="term-dots"><span class="dot r"></span><span class="dot y"></span><span
+                                class="dot g"></span></div>
+                        <div class="term-title">root@onolam:~/ijtimoiy$</div>
+                    </div>
+                    <div class="term-body">
+                        <p class="term-txt">> Ijtimoiy kanallar yuklanmoqda... <span class="t-cyan">[OK]</span><br>> Yangilanishlar uchun meni ushbu platformalarda kuzatib boring:<br>> Foydalanuvchi kiritishi kutilmoqda... <span class="cur-c">_</span></p>
+                        <div class="ch-grid ch-grid-2">
+                            <a href="https://instagram.com/onolam.uz" target="_blank" class="ch-card">
+                                <div class="ch-icon ig-i"><i class="fab fa-instagram"></i></div>
+                                <div class="ch-info">
+                                    <div class="ch-name">INSTAGRAM</div>
+                                    <div class="ch-desc">Loyihalar va yangiliklar</div>
+                                </div>
+                                <div class="ch-act ch-act-c">> follow_</div>
+                            </a>
+                            <a href="https://t.me/onolam_kanal" target="_blank" class="ch-card">
+                                <div class="ch-icon tgc-i"><i class="fas fa-bullhorn"></i></div>
+                                <div class="ch-info">
+                                    <div class="ch-name">TELEGRAM</div>
+                                    <div class="ch-desc">Kanal (yangiliklar)</div>
+                                </div>
+                                <div class="ch-act ch-act-c">> follow_</div>
+                            </a>
+                            <a href="https://github.com/OnOlam" target="_blank" class="ch-card">
+                                <div class="ch-icon gh-i"><i class="fab fa-github"></i></div>
+                                <div class="ch-info">
+                                    <div class="ch-name">GITHUB</div>
+                                    <div class="ch-desc">Kodlar va loyihalar</div>
+                                </div>
+                                <div class="ch-act ch-act-c">> follow_</div>
+                            </a>
+                            <a href="https://youtube.com/@onolam" target="_blank" class="ch-card">
+                                <div class="ch-icon yt-i"><i class="fab fa-youtube"></i></div>
+                                <div class="ch-info">
+                                    <div class="ch-name">YOUTUBE</div>
+                                    <div class="ch-desc">Video darslar</div>
+                                </div>
+                                <div class="ch-act ch-act-c">> follow_</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo"><span class="logo-icon">◈</span><span>On<span>Olam</span></span></div>
+                <div class="footer-links">
+                    <a href="#hero">Bosh</a><a href="#about">Haqimda</a><a href="#projects">Loyihalar</a><a
+                        href="#skills">Ko'nikmalar</a><a href="#journey">Yo'lim</a><a href="#contact">Aloqa</a>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://github.com/OnOlam" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://t.me/onolam_platform" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="https://instagram.com/onolam.uz" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com/@onolam" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Halimjon Hasanov · OnOlam. Barcha huquqlar himoyalangan.</p>
+                <p class="footer-tag">#OnOlam · Kiberxavfsizlik yo'lida</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
