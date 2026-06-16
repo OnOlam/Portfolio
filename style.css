@@ -2393,6 +2393,9 @@ button {
   right: .85rem;
   font-size: 1.1rem;
   color: var(--t2);
+  background: none;
+  border: none;
+  cursor: pointer;
   transition: var(--tf);
 }
 
